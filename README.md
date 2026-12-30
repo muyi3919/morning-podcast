@@ -1,10 +1,10 @@
 # Morning Podcast · 晨闻播客
 
-每日晨报播客音频存档，博客 [KINA漫记](https://kina.ink/)「晨闻播客」栏目播放器直链本仓文件。
+这里保存 [KINA漫记](https://kina.ink/)「晨闻播客」的每期音频和字幕。博客播放器直接读取本仓库的音频文件。
 
-## 关于
+## 节目介绍
 
-晨闻播客是 KINA漫记的每日晨间新闻节目，主播 yomi、yuna，每天十来分钟，把头条、AI、ACG 和游戏讲清楚。
+每天早上，yomi 和 yuna 用十来分钟聊聊当天的新闻。
 
 - **更新**：每天早上发布一集
 - **内容**：头条、AI、科技、ACG、游戏、生活与网络热点，外加今日推荐
@@ -16,7 +16,6 @@
 - 文件名：`YYYYMMDD.mp3`，一集一个文件
 - 字幕：`YYYYMMDD.subs.json`，与音频同名
 - 直链格式：`https://raw.githubusercontent.com/muyi3919/morning-podcast/main/YYYYMMDD.mp3`
-- 主播：yomi、yuna
 
 ## 背景音乐
 
